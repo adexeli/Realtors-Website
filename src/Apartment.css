@@ -1,0 +1,76 @@
+.apartment-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 10rem;
+}
+
+.apttitle-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.apartment-cards {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cards {
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cards-bottom {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 1000px) {
+  .apartment-container {
+    margin-top: 3rem;
+    gap: 1.2rem;
+    justify-content: start;
+    align-items: start;
+  }
+
+  .apttitle-container {
+    gap: 0.25rem;
+    justify-content: start;
+    align-items: start;
+  }
+
+  .apttitle-container h2 {
+    font-size: 1.4rem;
+  }
+
+  .apartment-cards {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .cards {
+    width: 100%;
+    height: auto;
+    gap: 1rem;
+  }
+
+  .cards-bottom {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

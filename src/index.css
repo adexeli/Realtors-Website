@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lato", sans-serif;
+  text-decoration: none;
+  list-style: none;
+  outline: none;
+}
+
+:root {
+  --container-width-lg: 90%;
+  --container-width-md: 90%;
+  --container-width-sm: 94%;
+
+  --transition: all 40ms ease;
+}
+
+.container_main {
+  width: var(--container-width-lg);
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+body {
+  background-color: #f7f7f7;
+}
+
+@media (max-width: 1000px) {
+  .container_main {
+    width: var(--container-width-md);
+  }
+}
+
+@media (max-width: 600px) {
+  .container_main {
+    width: var(--container-width-sm);
+  }
+}
